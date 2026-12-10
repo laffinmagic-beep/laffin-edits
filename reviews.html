@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Laffin Edits — Reviews | Video Editing for Creators, Performers & Businesses</title>
-  <style>html,body{margin:0;padding:0;background:#06060a;overflow-x:hidden;}
+  <style>html,body{margin:0;padding:0;background:transparent;overflow-x:hidden;}
 /* === LAFFIN MOBILE CLEANUP START === */
 /* Mobile cleanup pass */
 @media (max-width: 600px) {
@@ -16,7 +16,7 @@
 /* === LAFFIN MOBILE CLEANUP END === */
 
 </style>
-<style>html,body,#root,.page-wrapper,.container{background:#06060a !important;overflow-x:hidden !important;}</style>
+<style>html,body,#root,.page-wrapper,.container{background:transparent !important;overflow-x:hidden !important;}</style>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -246,6 +246,31 @@
   .le-footer-top { grid-template-columns: 1fr; gap: 30px; }
   .le-footer-bottom { flex-direction: column; text-align: center; }
 }
+
+/* Vegas full-screen background */
+.vegas-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 0;
+  animation: vegasFade 1.6s ease-out forwards;
+}
+.vegas-bg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(6, 6, 10, 0.77);
+}
+@keyframes vegasFade {
+  to { opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .vegas-bg { animation: none; opacity: 1; }
+}
+
 </style>
 
 <!-- fonts loaded above -->
@@ -265,7 +290,7 @@
   --red-bright: #e05544;
   --silver: #c8cce0;
   --white:  #f0eeff;
-  background: var(--black);
+  background: transparent;
   color: var(--white);
   font-family: 'Inter', sans-serif;
   overflow-x: hidden;
@@ -276,7 +301,7 @@
 .rv-hero {
   padding: 80px 24px 50px;
   text-align: center; position: relative; overflow: hidden;
-  background: var(--black);
+  background: transparent;
 }
 .rv-hero-bg {
   position: absolute; inset: 0;
@@ -542,6 +567,8 @@
   ]
 }
 </script>
+
+<div class="vegas-bg" style="background-image:url('https://cdn.pixabay.com/photo/2025/12/07/04/47/las-vegas-strip-9999484_1280.jpg')"></div>
 
 <!-- HEADER HTML -->
 <nav class="le-nav" id="leNav">

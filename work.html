@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Laffin Edits — Client Work | Portfolio & Reviews</title>
-  <style>html,body{margin:0;padding:0;background:#06060a;overflow-x:hidden;}
+  <style>html,body{margin:0;padding:0;background:transparent;overflow-x:hidden;}
 /* === LAFFIN MOBILE CLEANUP START === */
 /* Mobile cleanup pass */
 @media (max-width: 600px) {
@@ -41,7 +41,7 @@
 }
 
 </style>
-<style>html,body,#root,.page-wrapper,.container{background:#06060a !important;overflow-x:hidden !important;}</style>
+<style>html,body,#root,.page-wrapper,.container{background:transparent !important;overflow-x:hidden !important;}</style>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -274,6 +274,31 @@
   .le-footer-top { grid-template-columns: 1fr; gap: 30px; }
   .le-footer-bottom { flex-direction: column; text-align: center; }
 }
+
+/* Vegas full-screen background */
+.vegas-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 0;
+  animation: vegasFade 1.6s ease-out forwards;
+}
+.vegas-bg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(6, 6, 10, 0.77);
+}
+@keyframes vegasFade {
+  to { opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .vegas-bg { animation: none; opacity: 1; }
+}
+
 </style>
 
 
@@ -314,6 +339,8 @@
   100% { transform: translate3d(-35px, -20vh, 0) scale(0.4); opacity: 0; }
 }
 </style>
+
+<div class="vegas-bg" style="background-image:url('https://cdn.pixabay.com/photo/2018/01/27/21/39/las-vegas-3112249_1280.jpg')"></div>
 
 <!-- HEADER HTML -->
 <nav class="le-nav" id="leNav">
@@ -392,7 +419,7 @@ window.addEventListener('scroll', function() {
   --red-bright: #e05544;
   --silver: #c8cce0;
   --white:  #f0eeff;
-  background: var(--black);
+  background: transparent;
   color: var(--white);
   font-family: 'Inter', sans-serif;
   overflow-x: hidden;
@@ -403,7 +430,7 @@ window.addEventListener('scroll', function() {
 .wk-hero {
   padding: 80px 24px 50px;
   text-align: center; position: relative; overflow: hidden;
-  background: var(--black);
+  background: transparent;
 }
 .wk-hero-bg {
   position: absolute; inset: 0;
@@ -474,12 +501,12 @@ window.addEventListener('scroll', function() {
   font-size: 0.95rem; line-height: 1.75;
   color: rgba(200,204,224,0.55); max-width: 520px; margin: 0 auto;
 }
-.wk-dark { background: var(--black); }
+.wk-dark { background: transparent; }
 .wk-deep { background: var(--deep); position: relative; }
 .wk-deep::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 1px; background: linear-gradient(90deg, transparent, var(--blue), transparent); }
 
 /* ─── FEATURED VIDEO ─── */
-.wk-featured { background: var(--black); padding: 0 24px 60px; }
+.wk-featured { background: transparent; padding: 0 24px 60px; }
 .wk-featured-inner { max-width: 900px; margin: 0 auto; }
 .wk-featured-label {
   font-family: 'Barlow Condensed', sans-serif;
@@ -718,7 +745,7 @@ window.addEventListener('scroll', function() {
       <div class="wk-featured-title">Jason R. Smith — Magic Performance</div>
       <div class="wk-featured-sub">Performance Edit · Featured</div>
 
-      <style>html,body,#root,.page-wrapper,.container{background:#06060a !important;overflow-x:hidden !important;}</style>
+      <style>html,body,#root,.page-wrapper,.container{background:transparent !important;overflow-x:hidden !important;}</style>
 <!-- ============================================================
            ADD YOUR FEATURED VIDEO HERE IN BIZLY
            After pasting this code block:
@@ -732,7 +759,7 @@ window.addEventListener('scroll', function() {
           <source src="https://assets.cdn.filesafe.space/SmAelT8y3Vrn0z7sHkYM/media/69ee8a9a717d5dd4e1314765.mp4" type="video/mp4">
         </video>
       </div>
-      <style>html,body,#root,.page-wrapper,.container{background:#06060a !important;overflow-x:hidden !important;}</style>
+      <style>html,body,#root,.page-wrapper,.container{background:transparent !important;overflow-x:hidden !important;}</style>
 <!-- ============================================================
            END FEATURED VIDEO PLACEHOLDER
            ============================================================ -->
@@ -757,7 +784,7 @@ window.addEventListener('scroll', function() {
         <p class="wk-section-desc">Click any video to watch. More work added regularly as new projects come in.</p>
       </div>
 
-      <style>html,body,#root,.page-wrapper,.container{background:#06060a !important;overflow-x:hidden !important;}</style>
+      <style>html,body,#root,.page-wrapper,.container{background:transparent !important;overflow-x:hidden !important;}</style>
 <!-- ============================================================
            ADD YOUR ADDITIONAL VIDEOS HERE IN BIZLY
            After pasting this code, go into Bizly editor and:
@@ -986,7 +1013,7 @@ window.addEventListener('scroll', function() {
           </div>
 
           <!-- Featured Social Media Video — Houdini Wraps -->
-          <div style="padding:0; overflow:hidden; display:flex; justify-content:center; background:#06060a; max-height:420px;">
+          <div style="padding:0; overflow:hidden; display:flex; justify-content:center; background:transparent; max-height:420px;">
             <video style="display:block; height:420px; width:auto; max-width:100%; object-fit:contain;" controls poster="https://assets.cdn.filesafe.space/SmAelT8y3Vrn0z7sHkYM/media/6a0ab6232e98e28fa1863d6b.png">
               <source src="https://assets.cdn.filesafe.space/SmAelT8y3Vrn0z7sHkYM/media/6a0ab55d2e98e28fa1861b21.mov" type="video/mp4">
             </video>
@@ -1006,7 +1033,7 @@ window.addEventListener('scroll', function() {
 
                 <!-- Prestige Worldwide 1 -->
                 <div style="border-radius:8px; overflow:hidden; border:1px solid rgba(192,57,43,0.2);">
-                  <div style="display:flex; justify-content:center; background:#06060a; max-height:300px;">
+                  <div style="display:flex; justify-content:center; background:transparent; max-height:300px;">
                     <video style="display:block; height:300px; width:auto; max-width:100%; object-fit:contain;" controls poster="https://assets.cdn.filesafe.space/SmAelT8y3Vrn0z7sHkYM/media/6a0ab9bf19e1ac5f52a4b816.png">
                       <source src="https://assets.cdn.filesafe.space/SmAelT8y3Vrn0z7sHkYM/media/6a0ab9ce19e1ac5f52a4ba57.mov" type="video/mp4">
                     </video>
@@ -1019,7 +1046,7 @@ window.addEventListener('scroll', function() {
 
                 <!-- Prestige Worldwide 2 -->
                 <div style="border-radius:8px; overflow:hidden; border:1px solid rgba(192,57,43,0.2);">
-                  <div style="display:flex; justify-content:center; background:#06060a; max-height:300px;">
+                  <div style="display:flex; justify-content:center; background:transparent; max-height:300px;">
                     <video style="display:block; height:300px; width:auto; max-width:100%; object-fit:contain;" controls poster="https://assets.cdn.filesafe.space/SmAelT8y3Vrn0z7sHkYM/media/6a0abb4bdbe569a25dc45fc3.png">
                       <source src="https://assets.cdn.filesafe.space/SmAelT8y3Vrn0z7sHkYM/media/6a0abaed19e1ac5f52a4eadc.mp4" type="video/mp4">
                     </video>
@@ -1047,7 +1074,7 @@ window.addEventListener('scroll', function() {
           </div>
 
           <!-- Featured Product Promo — Kenny Bang Bang Phobia Deck -->
-          <div style="padding:0; overflow:hidden; display:flex; justify-content:center; background:#06060a; max-height:420px;">
+          <div style="padding:0; overflow:hidden; display:flex; justify-content:center; background:transparent; max-height:420px;">
             <video style="display:block; height:auto; max-height:420px; width:100%; max-width:100%; object-fit:contain; object-position:center top; background:#ffffff;" controls poster="https://assets.cdn.filesafe.space/SmAelT8y3Vrn0z7sHkYM/media/6a0fe94f6cc0eead5c963f58.png">
               <source src="https://assets.cdn.filesafe.space/SmAelT8y3Vrn0z7sHkYM/media/69ee8a6905d4199001cb55e6.mov" type="video/mp4">
             </video>
@@ -1062,7 +1089,7 @@ window.addEventListener('scroll', function() {
         </div>
 
    </div>
-   <style>html,body,#root,.page-wrapper,.container{background:#06060a !important;overflow-x:hidden !important;}</style>
+   <style>html,body,#root,.page-wrapper,.container{background:transparent !important;overflow-x:hidden !important;}</style>
 </div>
 </section> 
   <!-- ─── CTA ─── -->
@@ -1088,7 +1115,7 @@ window.addEventListener('scroll', function() {
         <h2 class="wk-title">Request a <span>Quote</span></h2>
         <p class="wk-section-desc">Fast response. No obligation. Let's talk about your project.</p>
       </div>
-      <style>html,body,#root,.page-wrapper,.container{background:#06060a !important;overflow-x:hidden !important;}</style>
+      <style>html,body,#root,.page-wrapper,.container{background:transparent !important;overflow-x:hidden !important;}</style>
 <!-- ============================================================
            PASTE YOUR BIZLY FORM EMBED CODE BELOW THIS LINE
            ============================================================ -->
@@ -1112,7 +1139,7 @@ window.addEventListener('scroll', function() {
       </iframe>
       <script src="https://files.bizlyapp.com/js/form_embed.js"></script>
       </div>
-      <style>html,body,#root,.page-wrapper,.container{background:#06060a !important;overflow-x:hidden !important;}</style>
+      <style>html,body,#root,.page-wrapper,.container{background:transparent !important;overflow-x:hidden !important;}</style>
 <!-- ============================================================
            PASTE YOUR BIZLY FORM EMBED CODE ABOVE THIS LINE
            ============================================================ -->
