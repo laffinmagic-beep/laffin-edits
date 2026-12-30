@@ -714,7 +714,7 @@ window.addEventListener('scroll', function() {
 .le-why { background: var(--deep); position: relative; }
 .le-why::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 1px; background: linear-gradient(90deg, transparent, var(--blue), transparent); }
 .le-why-grid {
-  display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px;
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;
 }
 .le-why-card {
   background: rgba(6,6,10,0.8);
@@ -880,7 +880,7 @@ window.addEventListener('scroll', function() {
 /* ─── RESPONSIVE ─── */
 @media (max-width: 900px) {
   .le-services-grid { grid-template-columns: 1fr 1fr; }
-  .le-why-grid { grid-template-columns: 1fr 1fr; }
+  .le-why-grid { grid-template-columns: 1fr; }
   .le-process-steps { grid-template-columns: 1fr 1fr; gap: 20px; }
   .le-process-steps::before { display: none; }
   .le-reviews-grid { grid-template-columns: 1fr; }
